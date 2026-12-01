@@ -11,7 +11,7 @@ I build software across embedded IoT, Linux system utilities, Chromium extension
 
 ## Other Repositories
 
-- [Belajar-DevOps](https://github.com/aVan1ty/Belajar-DevOps): Containerized Flask tournament points calculator built with Docker.
+- [esports-point-calculator](https://github.com/aVan1ty/esports-point-calculator): Containerized Flask tournament points calculator built with Docker.
 - [Praktikum-Pemrograman-Komputer](https://github.com/aVan1ty/Praktikum-Pemrograman-Komputer): Tkinter and SQLite expense tracker with CRUD operations and CSV export.
 
 ## Technologies Used
